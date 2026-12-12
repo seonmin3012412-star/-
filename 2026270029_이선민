@@ -1,13 +1,8 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <!-- title 태그 -->
-    <title>한로로 - 나무위키 스타일 자기소개</title>
-
-    <!-- style 태그 -->
+    <title>이선민 - 나무위키 자기소개</title>
     <style>
-        /* 전체 및 태그 선택자, 배경 속성, 글자 속성, 크기 단위(px, %) */
         body {
             background-color: #f4f4f4;
             font-family: 'Malgun Gothic', sans-serif;
@@ -16,22 +11,16 @@
             margin: 0px;
             padding: 0px;
         }
-
-        /* 시맨틱 태그: header */
         header {
             background-color: #00a495;
             color: #ffffff;
             padding: 15px 20px;
         }
-
-        /* 후손 선택자 */
         header h1 {
             margin: 0px;
             font-size: 24px;
             display: inline-block;
         }
-
-        /* 시맨틱 태그: nav */
         nav {
             display: inline-block;
             margin-left: 30px;
@@ -43,8 +32,6 @@
             margin-right: 15px;
             font-weight: bold;
         }
-
-        /* 아이디 선택자, 박스 속성 */
         #container {
             width: 90%;
             max-width: 1000px;
@@ -53,8 +40,6 @@
             border: 1px solid #cccccc;
             padding: 25px;
         }
-
-        /* 클래스 선택자 */
         .wiki-title {
             font-size: 32px;
             font-weight: bold;
@@ -62,7 +47,6 @@
             padding-bottom: 10px;
             margin-bottom: 10px;
         }
-
         .category-box {
             border: 1px solid #dddddd;
             background-color: #f9f9f9;
@@ -70,8 +54,6 @@
             margin-bottom: 20px;
             font-size: 13px;
         }
-
-        /* 목차 박스 */
         #toc-box {
             width: 300px;
             border: 1px solid #cccccc;
@@ -91,27 +73,22 @@
             display: inline-block;
             vertical-align: top;
         }
-
         table {
             width: 100%;
             border-collapse: collapse;
         }
-
         th, td {
             border: 1px solid #dddddd;
             padding: 8px;
             text-align: left;
             font-size: 14px;
         }
-
         th {
             background-color: #00a495;
             color: #ffffff;
             width: 30%;
             text-align: center;
         }
-
-        /* 제목 글자 태그 스타일 */
         h2 {
             font-size: 22px;
             border-bottom: 1px solid #cccccc;
@@ -124,8 +101,6 @@
             font-size: 18px;
             margin-top: 20px;
         }
-
-        /* 본문 글자 및 span 스타일 */
         p {
             line-height: 160%;
         }
@@ -141,7 +116,6 @@
             text-decoration: line-through;
         }
 
-        /* 배경 이미지 URL 단위 활용 */
         .banner-bg {
             width: 100%;
             height: 150px;
@@ -150,8 +124,6 @@
             background-position: center;
             margin-bottom: 20px;
         }
-
-        /* 입력 양식 및 속성 선택자 (type만 사용) */
         #comment-section {
             margin-top: 40px;
             padding: 15px;
@@ -173,8 +145,6 @@
             border: none;
             font-weight: bold;
         }
-
-        /* 가시 속성 제어용 클래스 */
         .hidden-box {
             display: none;
             background-color: #eeeeee;
@@ -182,8 +152,6 @@
             margin-top: 10px;
             border: 1px dashed #999999;
         }
-
-        /* 시맨틱 태그: footer */
         footer {
             text-align: center;
             padding: 20px;
@@ -196,7 +164,6 @@
 </head>
 <body>
 
-    <!-- 시맨틱 태그: header, nav -->
     <header>
         <h1>나무위키</h1>
         <nav>
@@ -206,22 +173,14 @@
             <a href="#sec4">여담</a>
         </nav>
     </header>
-
-    <!-- div 태그 (메인 컨테이너) -->
     <div id="container">
         
-        <!-- 제목 글자 태그 -->
-        <h1 class="wiki-title">한로로</h1>
+        <h1 class="wiki-title">이선민</h1>
 
-        <!-- 분류 박스 -->
         <div class="category-box">
             <strong>분류:</strong> <a href="#">대한민국의 싱어송라이터</a> | <a href="#">2000년 출생</a> | <a href="#">인디 뮤지션</a>
         </div>
-
-        <!-- 배경 속성(url) 확인용 배너 -->
         <div class="banner-bg"></div>
-
-        <!-- 목차 (목록 태그, 하이퍼링크 태그) -->
         <div id="toc-box">
             <strong>목차</strong>
             <ol>
@@ -235,8 +194,6 @@
                 <li><a href="#sec4">여담</a></li>
             </ol>
         </div>
-
-        <!-- 우측 프로필 표 (테이블 태그, 미디어 태그) -->
         <div id="profile-box">
             <table>
                 <tr>
@@ -244,8 +201,7 @@
                 </tr>
                 <tr>
                     <td colspan="2" style="text-align: center;">
-                        <!-- 미디어 태그: img (실제 이미지 경로로 수정 가능) -->
-                        <img src="https://via.placeholder.com/250x250?text=HANRORO" alt="한로로 프로필 사진" width="250" height="250">
+                        <img src="https://via.placeholder.com/250x250?text=HANRORO" alt="이선민 사진" width="250" height="250">
                     </td>
                 </tr>
                 <tr>
