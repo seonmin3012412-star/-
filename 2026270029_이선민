@@ -63,8 +63,6 @@
             display: inline-block;
             vertical-align: top;
         }
-
-        /* 프로필 테이블 영역 */
         #profile-box {
             width: 350px;
             border: 2px solid #00a495;
