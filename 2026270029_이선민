@@ -1,3 +1,270 @@
 <!DOCTYPE html>
-<html>
-<head></head>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <!-- title 태그 -->
+    <title>한로로 - 나무위키 스타일 자기소개</title>
+
+    <!-- style 태그 -->
+    <style>
+        /* 전체 및 태그 선택자, 배경 속성, 글자 속성, 크기 단위(px, %) */
+        body {
+            background-color: #f4f4f4;
+            font-family: 'Malgun Gothic', sans-serif;
+            font-size: 15px;
+            color: #333333;
+            margin: 0px;
+            padding: 0px;
+        }
+
+        /* 시맨틱 태그: header */
+        header {
+            background-color: #00a495;
+            color: #ffffff;
+            padding: 15px 20px;
+        }
+
+        /* 후손 선택자 */
+        header h1 {
+            margin: 0px;
+            font-size: 24px;
+            display: inline-block;
+        }
+
+        /* 시맨틱 태그: nav */
+        nav {
+            display: inline-block;
+            margin-left: 30px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+        /* 아이디 선택자, 박스 속성 */
+        #container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border: 1px solid #cccccc;
+            padding: 25px;
+        }
+
+        /* 클래스 선택자 */
+        .wiki-title {
+            font-size: 32px;
+            font-weight: bold;
+            border-bottom: 2px solid #00a495;
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+        }
+
+        .category-box {
+            border: 1px solid #dddddd;
+            background-color: #f9f9f9;
+            padding: 8px 12px;
+            margin-bottom: 20px;
+            font-size: 13px;
+        }
+
+        /* 목차 박스 */
+        #toc-box {
+            width: 300px;
+            border: 1px solid #cccccc;
+            background-color: #f9f9f9;
+            padding: 15px;
+            margin-bottom: 20px;
+            display: inline-block;
+            vertical-align: top;
+        }
+
+        /* 프로필 테이블 영역 */
+        #profile-box {
+            width: 350px;
+            border: 2px solid #00a495;
+            margin-left: 20px;
+            margin-bottom: 20px;
+            display: inline-block;
+            vertical-align: top;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #dddddd;
+            padding: 8px;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        th {
+            background-color: #00a495;
+            color: #ffffff;
+            width: 30%;
+            text-align: center;
+        }
+
+        /* 제목 글자 태그 스타일 */
+        h2 {
+            font-size: 22px;
+            border-bottom: 1px solid #cccccc;
+            padding-bottom: 5px;
+            margin-top: 30px;
+            color: #00a495;
+        }
+
+        h3 {
+            font-size: 18px;
+            margin-top: 20px;
+        }
+
+        /* 본문 글자 및 span 스타일 */
+        p {
+            line-height: 160%;
+        }
+
+        .highlight {
+            background-color: #e0f5f3;
+            font-weight: bold;
+            padding: 2px 4px;
+        }
+
+        .strike-text {
+            color: #888888;
+            text-decoration: line-through;
+        }
+
+        /* 배경 이미지 URL 단위 활용 */
+        .banner-bg {
+            width: 100%;
+            height: 150px;
+            background-image: url('https://via.placeholder.com/1000x150/00a495/ffffff?text=HANRORO+ARCHIVE');
+            background-size: cover;
+            background-position: center;
+            margin-bottom: 20px;
+        }
+
+        /* 입력 양식 및 속성 선택자 (type만 사용) */
+        #comment-section {
+            margin-top: 40px;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border: 1px solid #dddddd;
+        }
+
+        input[type="text"] {
+            width: 70%;
+            padding: 8px;
+            border: 1px solid #cccccc;
+        }
+
+        input[type="button"] {
+            width: 20%;
+            padding: 8px;
+            background-color: #00a495;
+            color: #ffffff;
+            border: none;
+            font-weight: bold;
+        }
+
+        /* 가시 속성 제어용 클래스 */
+        .hidden-box {
+            display: none;
+            background-color: #eeeeee;
+            padding: 10px;
+            margin-top: 10px;
+            border: 1px dashed #999999;
+        }
+
+        /* 시맨틱 태그: footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+            color: #777777;
+            border-top: 1px solid #dddddd;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 시맨틱 태그: header, nav -->
+    <header>
+        <h1>나무위키</h1>
+        <nav>
+            <a href="#sec1">개요</a>
+            <a href="#sec2">특징</a>
+            <a href="#sec3">디스코그래피</a>
+            <a href="#sec4">여담</a>
+        </nav>
+    </header>
+
+    <!-- div 태그 (메인 컨테이너) -->
+    <div id="container">
+        
+        <!-- 제목 글자 태그 -->
+        <h1 class="wiki-title">한로로</h1>
+
+        <!-- 분류 박스 -->
+        <div class="category-box">
+            <strong>분류:</strong> <a href="#">대한민국의 싱어송라이터</a> | <a href="#">2000년 출생</a> | <a href="#">인디 뮤지션</a>
+        </div>
+
+        <!-- 배경 속성(url) 확인용 배너 -->
+        <div class="banner-bg"></div>
+
+        <!-- 목차 (목록 태그, 하이퍼링크 태그) -->
+        <div id="toc-box">
+            <strong>목차</strong>
+            <ol>
+                <li><a href="#sec1">개요</a></li>
+                <li><a href="#sec2">음악적 특징</a>
+                    <ul>
+                        <li><a href="#sec2-1">가사 스타일</a></li>
+                    </ul>
+                </li>
+                <li><a href="#sec3">주요 발매곡</a></li>
+                <li><a href="#sec4">여담</a></li>
+            </ol>
+        </div>
+
+        <!-- 우측 프로필 표 (테이블 태그, 미디어 태그) -->
+        <div id="profile-box">
+            <table>
+                <tr>
+                    <th colspan="2">한로로 (HANRORO)</th>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align: center;">
+                        <!-- 미디어 태그: img (실제 이미지 경로로 수정 가능) -->
+                        <img src="https://via.placeholder.com/250x250?text=HANRORO" alt="한로로 프로필 사진" width="250" height="250">
+                    </td>
+                </tr>
+                <tr>
+                    <th>본명</th>
+                    <td>한지수</td>
+                </tr>
+                <tr>
+                    <th>출생</th>
+                    <td>2000년 11월 11일</td>
+                </tr>
+                <tr>
+                    <th>학력</th>
+                    <td>건국대학교 (국어국문학 / 학사)</td>
+                </tr>
+                <tr>
+                    <th>데뷔</th>
+                    <td>2022년 디지털 싱글 《입춘》</td>
+                </tr>
+                <tr>
+                    <th>링크</th>
+                    <td>
+                        <a href="
