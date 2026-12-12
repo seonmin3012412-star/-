@@ -168,9 +168,8 @@
         <h1>나무위키</h1>
         <nav>
             <a href="#sec1">개요</a>
-            <a href="#sec2">특징</a>
-            <a href="#sec3">디스코그래피</a>
-            <a href="#sec4">여담</a>
+            <a href="#sec2">성격</a>
+            <a href="#sec3">여담</a>
         </nav>
     </header>
     <div id="container">
@@ -178,20 +177,14 @@
         <h1 class="wiki-title">이선민</h1>
 
         <div class="category-box">
-            <strong>분류:</strong> <a href="#">대한민국의 싱어송라이터</a> | <a href="#">2000년 출생</a> | <a href="#">인디 뮤지션</a>
-        </div>
+            <strong>분류:</strong> <a href="#">대한민국의 대학생</a> | <a href="#">2006년 출생</a> |</div>
         <div class="banner-bg"></div>
         <div id="toc-box">
             <strong>목차</strong>
             <ol>
                 <li><a href="#sec1">개요</a></li>
-                <li><a href="#sec2">음악적 특징</a>
-                    <ul>
-                        <li><a href="#sec2-1">가사 스타일</a></li>
-                    </ul>
-                </li>
-                <li><a href="#sec3">주요 발매곡</a></li>
-                <li><a href="#sec4">여담</a></li>
+                <li><a href="#sec2">성격</a></li>
+                <li><a href="#sec3">여담</a></li>
             </ol>
         </div>
         <div id="profile-box">
